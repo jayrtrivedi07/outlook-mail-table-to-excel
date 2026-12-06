@@ -109,4 +109,4 @@ function main(
 
 ---
 
-Built by [Jayaprakash Trivedi](https://github.com/jayaprakashrtrivedi-bot) · Power BI & Power Automate
+Built by [Jayaprakash Trivedi](https://github.com/jayrtrivedi07) · Power BI & Power Automate
